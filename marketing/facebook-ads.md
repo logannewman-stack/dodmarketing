@@ -1,6 +1,6 @@
 # Detail On Demand: Facebook & Instagram ad scripts
 
-> **Older scripts (note added Jan 1, 2027).** The offer and the prices in this file are out of date: the ads' code is now DETAIL50 ($50 off the first detail) and a Full Detail is $199 to $259 by size with it. Use [ads-jan-2027.md](ads-jan-2027.md). Do not run a script from here without changing its prices first.
+> **Older scripts (note added Jan 1, 2027).** Use [ads-jan-2027.md](ads-jan-2027.md) first. Two things changed since these were written. The ads' code is now DETAIL50, $50 off the first detail, not DETAIL10. And every price below is now the price with that $50 already off (a Full Detail for a car is $249, and $199 with the code), so never say one of them and "$50 off" as if the $50 came off it again.
 
 Every ad here is written to be filmed on a phone, voiced by you (or a customer), and edited in CapCut. How to shoot and record is in [filming-guide.md](filming-guide.md). How the clicks turn into bookings is in [signup-funnel.md](signup-funnel.md).
 
