@@ -1,8 +1,25 @@
-# January ads: three to make, in this order
+# January ads: four to make, in this order
 
 Why: from Dec 23 to Jan 1 the booking ads cost about $2,056 for 319 taps, and 18 of those people booked. That is $6.44 a tap and $114 a booking. To reach $50 with the same page, a tap has to cost about $2.80; with the same ads, more than twice as many visitors would have to book. Both can move, and the ad is the half that has not been changed: all four ad sets run an ad with the same name.
 
 (Dec 31 and Jan 1 were the worst days, $8.62 and about $14 a tap. Some of that is the holiday, so judge new ads against $5.88 to $6.77, the days before it.)
+
+## What the four ads running now have done (Dec 20 to Jan 1)
+
+They all have the same name, so go by the ad set. Bookings are counted from our own booking records, not Meta's guess.
+
+| Ad set | Spent | Taps | A tap costs | Booked | A booking costs |
+|---|---|---|---|---|---|
+| R1 | $508 | 92 | $5.52 | 6 | **$85** |
+| R4 | $784 | 108 | $7.26 | 6 | $131 |
+| R2 | $412 | 66 | $6.24 | 3 | $137 |
+| R3 | $675 | 96 | $7.03 | 3 | **$225** |
+
+- **R1's video is the one to copy.** It costs the least to show, to get a tap from and to get a booking from. Open it first and make the new ones start the way it starts.
+- **R3 is the weakest** on bookings. With 3 to 6 bookings each this can still be luck, so it is a reason to look, not proof.
+- **R2 gets twice the taps per view (2.0%) but is the dearest to show.** Its first seconds work: 67 of 100 people watch 3 seconds, against about 40 for the others. Use its opening on another ad.
+- **People have not seen these too often** (1.05 times each), so the ads are not worn out. They are just ordinary: about 1 in 100 taps.
+- **Everyone who booked did it within 8 minutes of the tap, most within 3.** Nobody came back a day later. So about 450 people looked at the price and left for good, which is why there is a fourth ad below.
 
 **The prices, in every ad:** Car $199, SUV $229, truck $239, 3-row or van $259. That is a Full Detail with the $50 already off, exactly as the booking page shows it. The offer ends Jan 30, 2027.
 
@@ -65,6 +82,26 @@ No talking. One slow, close shot held for 3 seconds each: the vacuum clearing a 
 
 ---
 
+## 4. For the people who looked and left (no filming)
+
+Shown only to people who opened the booking page in the last 30 days and did not book. They know the price already, so this is the cheapest booking there is. Use the picture from ad 1, or the best after photo on its own.
+
+In Ads Manager: Audiences, Custom audience, Website, people who visited `/start`, 30 days. Leave out everyone with a Purchase in the last 180 days.
+
+It is a small group today (about 470 visits since Dec 20), so it can only use a few dollars a day.
+
+**Primary text**
+> Still need your car detailed?
+> Your $50 off is good through January 30. Pick a time and we come to you.
+> You don't pay until it's done.
+
+**Headline:** $50 off ends January 30
+**Button:** Book Now
+
+(Do not write "we saw you looked at us". Meta turns those down, and it puts people off.)
+
+---
+
 ## How to tell which one wins
 
 Look after each new ad has about 1,000 views or $50 of spend, not before.
@@ -74,3 +111,12 @@ Look after each new ad has about 1,000 views or $50 of spend, not before.
 | People who tap the link, per 100 who see it | 1.0 to 1.2 | 2 or more |
 | Cost of a tap | $5.88 to $6.77 | $4 or less at first, $2.80 to reach $50 |
 | Cost of a booking | $114 | $50 |
+
+## Every Monday, 10 minutes
+
+1. **Name each ad by its video** ("Logan driveway", "Vacuum line"), not by the offer. Then the numbers say which video works.
+2. **Read two numbers per ad:** cost of a tap, cost of a booking (Command Center, Ads).
+3. **An ad past $150 with no booking is the one to replace.** That is three times the $50 you are aiming for.
+4. **Put one new video next to the best one.** One at a time, or you can't tell what worked.
+5. **Answer every comment under the ads the same day.** "Sign me up" was written under one on Dec 30 and nobody has answered it yet.
+6. **Before a storm or a holiday, expect a slow few days.** Dec 30 to Jan 1 had no bookings. Don't judge an ad on those days.
