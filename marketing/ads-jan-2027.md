@@ -18,6 +18,7 @@ Made by the ad maker from one before and one after photo:
 node marketing/ad-maker/make-ad.mjs before.jpg after.jpg out-folder
 ```
 
+- **Where to find them:** 17 finished jobs already have matching before and after photos (front seats, back seats, trunk and, for most, the outside). Open the job in the Command Center.
 - **Pick:** the same angle in both, the dirtier the better. An interior usually beats an exterior.
 - **First:** the customer says yes by text, and the plate and house number are hidden.
 
