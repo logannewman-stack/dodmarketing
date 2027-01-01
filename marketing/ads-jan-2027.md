@@ -19,6 +19,7 @@ They all have the same name, so go by the ad set. Bookings are counted from our 
 - **R3 is the weakest** on bookings. With 3 to 6 bookings each this can still be luck, so it is a reason to look, not proof.
 - **R2 gets twice the taps per view (2.0%) but is the dearest to show.** Its first seconds work: 67 of 100 people watch 3 seconds, against about 40 for the others. Use its opening on another ad.
 - **People have not seen these too often** (1.05 times each), so the ads are not worn out. They are just ordinary: about 1 in 100 taps.
+- **Say the SUV price out loud.** The ads say $199, but an SUV is $229 and a truck $239, and most people who pick a size have one of those. Of 20 people with a car who reached checkout, 8 booked. Of 24 with an SUV, 5 did. The last six people who stopped at checkout (Dec 30) all had an SUV or a truck. It's not proof yet, but it is the first thing to fix in the next ad.
 - **Everyone who booked did it within 8 minutes of the tap, most within 3.** Nobody came back a day later. So about 450 people looked at the price and left for good, which is why there is a fourth ad below.
 
 **The prices, in every ad:** Car $199, SUV $229, truck $239, 3-row or van $259. That is a Full Detail with the $50 already off, exactly as the booking page shows it. The offer ends Jan 30, 2027.
